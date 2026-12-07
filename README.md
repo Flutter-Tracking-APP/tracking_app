@@ -22,25 +22,29 @@ Explore the Driver Tracking application through the following screenshots:
   <tr>
     <td align="center">
       <b>Login Screen</b><br/>
-      <img src="https://github.com/Flutter-Tracking-APP/tracking_app/blob/docs/readme/assets/screenshots/Screenshot%202026-12-07%20163509.png" width="220" alt="Driver Login Screen"/>
+      <img src="https://github.com/Flutter-Tracking-APP/tracking_app/blob/docs/readme/assets/screenshots/Screenshot%202026-12-07%20163509.png" width="300" alt="Driver Login Screen"/>
+    </td>
+    <td align="center">
+      <b>Login Screen</b><br/>
+      <img src="https://github.com/Flutter-Tracking-APP/tracking_app/blob/docs/readme/assets/screenshots/Screenshot%202026-12-07%20164535.png" width="300" alt="Driver Login Screen"/>
     </td>
     <td align="center">
       <b>Home Screen</b><br/>
-      <img src="https://github.com/Flutter-Tracking-APP/tracking_app/blob/docs/readme/assets/screenshots/Screenshot%202026-12-07%20163523.png" width="220" alt="Forget Password Screen"/>
+      <img src="https://github.com/Flutter-Tracking-APP/tracking_app/blob/docs/readme/assets/screenshots/Screenshot%202026-12-07%20163523.png" width="300" alt="Forget Password Screen"/>
     </td>
     <td align="center">
       <b>Orders Screen</b><br/>
-      <img src="https://github.com/Flutter-Tracking-APP/tracking_app/blob/docs/readme/assets/screenshots/Screenshot%202026-12-07%20163554.png" width="220" alt="Profile Screen"/>
+      <img src="https://github.com/Flutter-Tracking-APP/tracking_app/blob/docs/readme/assets/screenshots/Screenshot%202026-12-07%20163554.png" width="300" alt="Profile Screen"/>
     </td>
   </tr>
   <tr>
     <td align="center">
       <b>Order Details</b><br/>
-      <img src="https://github.com/Flutter-Tracking-APP/tracking_app/blob/docs/readme/assets/screenshots/Screenshot%202026-12-07%20163610.png" width="220" alt="Home Screen"/>
+      <img src="https://github.com/Flutter-Tracking-APP/tracking_app/blob/docs/readme/assets/screenshots/Screenshot%202026-12-07%20163610.png" width="300" alt="Home Screen"/>
     </td>
     <td align="center">
       <b>Map & Navigation</b><br/>
-      <img src="https://github.com/Flutter-Tracking-APP/tracking_app/blob/docs/readme/assets/screenshots/Screenshot%202026-12-07%20163632.png" width="220" alt="Order Result Screen"/>
+      <img src="https://github.com/Flutter-Tracking-APP/tracking_app/blob/docs/readme/assets/screenshots/Screenshot%202026-12-07%20163632.png" width="300" alt="Order Result Screen"/>
     </td>
     
   </tr>
