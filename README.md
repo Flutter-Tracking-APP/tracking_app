@@ -230,9 +230,6 @@ As a Flutter Developer, my contributions included:
 - Implementing secure local storage.
 - Collaborating with team members using Git and GitHub.
 
-## 👥 Team Members
-
-- Add team member names here.
 
 ## 📂 Project Structure
 
