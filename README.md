@@ -25,25 +25,25 @@ Explore the Driver Tracking application through the following screenshots:
       <img src="https://github.com/Flutter-Tracking-APP/tracking_app/blob/docs/readme/assets/screenshots/Screenshot%202026-12-07%20163509.png" width="300" alt="Driver Login Screen"/>
     </td>
     <td align="center">
-      <b>Login Screen</b><br/>
+      <b>Apply Screen</b><br/>
       <img src="https://github.com/Flutter-Tracking-APP/tracking_app/blob/docs/readme/assets/screenshots/Screenshot%202026-12-07%20164535.png" width="300" alt="Driver Apply Screen"/>
     </td>
     <td align="center">
-      <b>Home Screen</b><br/>
+      <b>Forget Password Screen</b><br/>
       <img src="https://github.com/Flutter-Tracking-APP/tracking_app/blob/docs/readme/assets/screenshots/Screenshot%202026-12-07%20163523.png" width="300" alt="Forget Password Screen"/>
     </td>
     <td align="center">
-      <b>Orders Screen</b><br/>
+      <b>Profile Screen</b><br/>
       <img src="https://github.com/Flutter-Tracking-APP/tracking_app/blob/docs/readme/assets/screenshots/Screenshot%202026-12-07%20163554.png" width="300" alt="Profile Screen"/>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <b>Order Details</b><br/>
+      <b>Home screens</b><br/>
       <img src="https://github.com/Flutter-Tracking-APP/tracking_app/blob/docs/readme/assets/screenshots/Screenshot%202026-12-07%20163610.png" width="300" alt="Home Screen"/>
     </td>
     <td align="center">
-      <b>Map & Navigation</b><br/>
+      <b>Order Result Screens</b><br/>
       <img src="https://github.com/Flutter-Tracking-APP/tracking_app/blob/docs/readme/assets/screenshots/Screenshot%202026-12-07%20163632.png" width="300" alt="Order Result Screen"/>
     </td>
     
