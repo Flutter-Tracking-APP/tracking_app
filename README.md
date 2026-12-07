@@ -26,7 +26,7 @@ Explore the Driver Tracking application through the following screenshots:
     </td>
     <td align="center">
       <b>Login Screen</b><br/>
-      <img src="https://github.com/Flutter-Tracking-APP/tracking_app/blob/docs/readme/assets/screenshots/Screenshot%202026-12-07%20164535.png" width="300" alt="Driver Login Screen"/>
+      <img src="https://github.com/Flutter-Tracking-APP/tracking_app/blob/docs/readme/assets/screenshots/Screenshot%202026-12-07%20164535.png" width="300" alt="Driver Apply Screen"/>
     </td>
     <td align="center">
       <b>Home Screen</b><br/>
